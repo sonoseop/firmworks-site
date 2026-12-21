@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:손;오섭;;;
+FN:손오섭
+ORG:펌웍스(FirmWorks)
+TITLE:대표 / 기술총괄
+TEL;TYPE=CELL:010-4426-6616
+EMAIL;TYPE=WORK:sonoseop@firmworks.co.kr
+URL:https://www.firmworks.co.kr
+ADR;TYPE=WORK:;2층;하신번영로151번길 24;사하구;부산광역시;;대한민국
+NOTE:임베디드 펌웨어 · 회로/PCB 설계 · 모터 제어 · 산업 통신 · PC 소프트웨어
+END:VCARD
